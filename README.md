@@ -4,8 +4,7 @@ A small web app that answers one question: **how many classes can I skip before 
 
 You enter your subjects, mark each class as attended or missed, and it tells you how much room you actually have — and how many classes in a row you need to attend to climb back if you're already short.
 
-**[Live demo →](https://attendance-calculator-0flgl9.freebuff.site)** — no install, no sign-up, nothing to download.
-
+**[Live demo →](https://attendance-calculator-neh.vercel.app/)** — no install, no sign-up, nothing to download.
 Built by **Nehemiah**.
 
 ![Screenshot of the attendance calculator](screenshot.png)
