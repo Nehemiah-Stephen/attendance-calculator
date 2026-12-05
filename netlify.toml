@@ -1,0 +1,8 @@
+# Netlify config: this project is plain static files, so there is nothing to build.
+[build]
+  publish = "."
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"

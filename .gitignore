@@ -1,0 +1,9 @@
+# OS + editor junk
+.DS_Store
+Thumbs.db
+*.swp
+
+# Host output (this project has no build step, but these can appear)
+.netlify/
+.vercel/
+node_modules/

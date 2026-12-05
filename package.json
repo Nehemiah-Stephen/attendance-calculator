@@ -1,0 +1,11 @@
+{
+  "name": "attendance-calculator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A small web app that answers: how many classes can I skip before I drop below 75%?",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/math.test.js"
+  },
+  "license": "MIT"
+}
